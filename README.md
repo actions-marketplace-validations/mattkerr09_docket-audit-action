@@ -45,4 +45,4 @@ The free version does not list every problem or write SARIF or JUnit files. Thos
 
 The full app: https://checkengineseo.com/?utm_source=github
 
-**Check Engine SEO: 50% off, only $19.50 until December 24, then 33% off, only $26.13 until January 31.** One payment.
+**Check Engine SEO: 27% off, only $28.47 until January 31.** One payment.
